@@ -33,7 +33,6 @@ The review checks the implementation against acceptance criteria `AC-01` through
 Examples of issues identified include:
 
 - Missing feedback on failed transactions
-- Merchant identity mismatch during PIN authorization
 - Ambiguities in failure-state handling
 
 ## Process Improvement
