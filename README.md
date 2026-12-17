@@ -32,8 +32,12 @@ The review checks the implementation against acceptance criteria `AC-01` through
 
 Examples of issues identified include:
 
-- Missing feedback on failed transactions
-- Ambiguities in failure-state handling
+- No error message is shown when a payment fails. After a wrong PIN, the user returns to the confirmation screen with no explanation (BUG-001, rated critical).
+- In the flow where the user types the amount, the amount is also cleared without warning.
+
+## Report
+
+The full 5-page review is in [Joseph_Swiftpay_QA_Lab.pdf](Joseph_Swiftpay_QA_Lab.pdf). Testing was done on a Figma prototype, not a working app.
 
 ## Process Improvement
 
